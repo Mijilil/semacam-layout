@@ -2,7 +2,7 @@
 import React, { useEffect } from "react";
 import { useTitle } from "./ujian/Ujian/TitleContext";
 
-function DynamicTitle() {
+export default function DynamicTitle() {
   const { title } = useTitle();
   useEffect(() => {
     document.title = title;
