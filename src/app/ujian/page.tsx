@@ -1,5 +1,6 @@
 import React from 'react';
-import Ujian from './ujian/Ujian/Ujian_544241108';
+import Ujian from "./Ujian/Ujian_544241108"; // <- ubah path jadi ../ujian/...
+
 
 export default function Page() {
   return (
